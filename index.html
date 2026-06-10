@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>భాషా - South Indian Translator</title>
+    <link rel="icon" type="image/x-icon" href="images/edit.ico"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header-top">
+            <h1 class="gradient-text">South Indian Translator</h1>
+            <div class="header-controls">
+                <span class="badge">Online Mode</span>
+                <!-- Theme Toggle Button -->
+                <button id="themeToggle" class="theme-btn" title="Toggle Bright/Dark Mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- About/Description Grid -->
+        <div class="bhasha-container">
+            <div class="bhasha-card">
+                <p>I designed this web app for people navigating new cities and cultures, ensuring that language is never a barrier to meaningful daily connection.</p>
+            </div>
+            <div class="bhasha-card">
+                <p>I built this translator for users who want to feel at home in any part of South India by making diverse local languages easy to understand.</p>
+            </div>
+            <div class="bhasha-card">
+                <p>I designed this lightweight, responsive tool for users seeking a simple and reliable solution to bridge daily communication gaps and bring communities closer together.</p>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="translator-container">
+            <div class="lang-selectors">
+                <select id="sourceLang">
+                    <option value="en">English</option>
+                    <option value="te">Telugu (తెలుగు)</option>
+                    <option value="ta">Tamil (தமிழ்)</option>
+                    <option value="kn">Kannada (ಕನ್ನಡ)</option>
+                    <option value="ml">Malayalam (മലയാളം)</option>
+                    <option value="hi">Hindi (हिन्दी)</option>
+                </select>
+
+                <button class="swap-btn" id="swapLanguages" title="Swap Languages">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 16-4-4 4-4"/><path d="M3 12h18"/><path d="m17 8 4 4-4 4"/></svg>
+                </button>
+
+                <select id="targetLang">
+                    <option value="ta">Tamil (தமிழ்)</option>
+                    <option value="en">English</option>
+                    <option value="te">Telugu (తెలుగు)</option>
+                    <option value="kn">Kannada (ಕನ್ನಡ)</option>
+                    <option value="ml">Malayalam (മലയാളം)</option>
+                    <option value="hi">Hindi (हिन्दी)</option>
+                </select>
+            </div>
+
+            <div class="text-areas">
+                <div class="box-pane input-box">
+                    <textarea id="sourceText" placeholder="Type or paste any text here to translate..."></textarea>
+                </div>
+                <div class="box-pane output-pane">
+                    <div id="outputText" class="output-text placeholder-text">Translation will appear here instantly...</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yarakal Lingaswamy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
